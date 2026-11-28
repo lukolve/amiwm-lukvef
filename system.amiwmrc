@@ -1,0 +1,11 @@
+FastQuit Off
+SizeBorder Right
+IconPalette MagicWB
+IconDir "/usr/local/lib/amiwm/"
+DefaultIcon "def_tool.info"
+CustomIconsOnly Off
+ShortLabelIcons Off
+TitlebarClock On
+TitleClockFormat "%H:%M:%S"
+Screen "Workbench Screen"
+Module "Keyboard" "Meta<M>:all:rotatescreens"
